@@ -1,0 +1,606 @@
+{
+  "top_terms_by_product": {
+    "AeroBlend Coffee Maker": [
+      {
+        "term": "aeroblend",
+        "score": 0.0431
+      },
+      {
+        "term": "feels",
+        "score": 0.0361
+      },
+      {
+        "term": "setup",
+        "score": 0.0323
+      },
+      {
+        "term": "purchase",
+        "score": 0.0287
+      },
+      {
+        "term": "experience",
+        "score": 0.0287
+      },
+      {
+        "term": "smooth",
+        "score": 0.0287
+      },
+      {
+        "term": "great purchase",
+        "score": 0.0287
+      },
+      {
+        "term": "experience smooth",
+        "score": 0.0287
+      },
+      {
+        "term": "overall experience",
+        "score": 0.0287
+      },
+      {
+        "term": "overall",
+        "score": 0.0287
+      },
+      {
+        "term": "great",
+        "score": 0.0287
+      },
+      {
+        "term": "quality",
+        "score": 0.0284
+      }
+    ],
+    "BrightView Desk Lamp": [
+      {
+        "term": "brightview",
+        "score": 0.0434
+      },
+      {
+        "term": "feels",
+        "score": 0.0319
+      },
+      {
+        "term": "setup",
+        "score": 0.0316
+      },
+      {
+        "term": "smooth",
+        "score": 0.0314
+      },
+      {
+        "term": "experience smooth",
+        "score": 0.0314
+      },
+      {
+        "term": "purchase",
+        "score": 0.0314
+      },
+      {
+        "term": "overall experience",
+        "score": 0.0314
+      },
+      {
+        "term": "experience",
+        "score": 0.0314
+      },
+      {
+        "term": "overall",
+        "score": 0.0314
+      },
+      {
+        "term": "great purchase",
+        "score": 0.0314
+      },
+      {
+        "term": "great",
+        "score": 0.0314
+      },
+      {
+        "term": "controls",
+        "score": 0.0312
+      }
+    ],
+    "CleanSweep Robot Vacuum": [
+      {
+        "term": "cleansweep",
+        "score": 0.0505
+      },
+      {
+        "term": "works reliably",
+        "score": 0.039
+      },
+      {
+        "term": "reliably",
+        "score": 0.039
+      },
+      {
+        "term": "works",
+        "score": 0.039
+      },
+      {
+        "term": "cleansweep works",
+        "score": 0.039
+      },
+      {
+        "term": "feels",
+        "score": 0.0316
+      },
+      {
+        "term": "quality",
+        "score": 0.0307
+      },
+      {
+        "term": "pairing",
+        "score": 0.0304
+      },
+      {
+        "term": "purchase",
+        "score": 0.0261
+      },
+      {
+        "term": "overall experience",
+        "score": 0.0261
+      },
+      {
+        "term": "great",
+        "score": 0.0261
+      },
+      {
+        "term": "great purchase",
+        "score": 0.0261
+      }
+    ],
+    "EchoBook Wireless Earbuds": [
+      {
+        "term": "echobook",
+        "score": 0.0473
+      },
+      {
+        "term": "works reliably",
+        "score": 0.0351
+      },
+      {
+        "term": "echobook works",
+        "score": 0.0351
+      },
+      {
+        "term": "reliably",
+        "score": 0.0351
+      },
+      {
+        "term": "works",
+        "score": 0.0351
+      },
+      {
+        "term": "feels",
+        "score": 0.0349
+      },
+      {
+        "term": "purchase",
+        "score": 0.0312
+      },
+      {
+        "term": "great",
+        "score": 0.0312
+      },
+      {
+        "term": "experience smooth",
+        "score": 0.0312
+      },
+      {
+        "term": "smooth",
+        "score": 0.0312
+      },
+      {
+        "term": "great purchase",
+        "score": 0.0312
+      },
+      {
+        "term": "overall",
+        "score": 0.0312
+      }
+    ],
+    "NovaFit Smartwatch": [
+      {
+        "term": "novafit",
+        "score": 0.0436
+      },
+      {
+        "term": "feels",
+        "score": 0.0364
+      },
+      {
+        "term": "setup",
+        "score": 0.0339
+      },
+      {
+        "term": "controls",
+        "score": 0.0305
+      },
+      {
+        "term": "settings",
+        "score": 0.0278
+      },
+      {
+        "term": "reliably",
+        "score": 0.0278
+      },
+      {
+        "term": "works",
+        "score": 0.0278
+      },
+      {
+        "term": "novafit works",
+        "score": 0.0278
+      },
+      {
+        "term": "works reliably",
+        "score": 0.0278
+      },
+      {
+        "term": "smartwatch",
+        "score": 0.0274
+      },
+      {
+        "term": "happy novafit",
+        "score": 0.0274
+      },
+      {
+        "term": "expectations",
+        "score": 0.0274
+      }
+    ]
+  },
+  "top_terms_by_issue_theme": {
+    "battery_life": [
+      {
+        "term": "battery",
+        "score": 0.1474
+      },
+      {
+        "term": "drains",
+        "score": 0.1302
+      },
+      {
+        "term": "unused",
+        "score": 0.1302
+      },
+      {
+        "term": "overnight",
+        "score": 0.1302
+      },
+      {
+        "term": "overnight unused",
+        "score": 0.1302
+      },
+      {
+        "term": "drains overnight",
+        "score": 0.1302
+      },
+      {
+        "term": "dies faster",
+        "score": 0.1284
+      },
+      {
+        "term": "faster advertised",
+        "score": 0.1284
+      },
+      {
+        "term": "faster",
+        "score": 0.1284
+      },
+      {
+        "term": "advertised",
+        "score": 0.1284
+      },
+      {
+        "term": "dies",
+        "score": 0.1284
+      },
+      {
+        "term": "battery dies",
+        "score": 0.1284
+      }
+    ],
+    "connectivity": [
+      {
+        "term": "pairing",
+        "score": 0.2052
+      },
+      {
+        "term": "rooms",
+        "score": 0.1501
+      },
+      {
+        "term": "disconnects rooms",
+        "score": 0.1501
+      },
+      {
+        "term": "disconnects",
+        "score": 0.1501
+      },
+      {
+        "term": "device drops",
+        "score": 0.1431
+      },
+      {
+        "term": "drops connection",
+        "score": 0.1431
+      },
+      {
+        "term": "drops",
+        "score": 0.1431
+      },
+      {
+        "term": "device",
+        "score": 0.1431
+      },
+      {
+        "term": "connection",
+        "score": 0.1431
+      },
+      {
+        "term": "bluetooth",
+        "score": 0.139
+      },
+      {
+        "term": "bluetooth pairing",
+        "score": 0.139
+      },
+      {
+        "term": "unreliable home",
+        "score": 0.139
+      }
+    ],
+    "customer_service": [
+      {
+        "term": "waiting answer",
+        "score": 0.1156
+      },
+      {
+        "term": "waiting",
+        "score": 0.1156
+      },
+      {
+        "term": "unhelpful waiting",
+        "score": 0.1156
+      },
+      {
+        "term": "unhelpful",
+        "score": 0.1156
+      },
+      {
+        "term": "service unhelpful",
+        "score": 0.1156
+      },
+      {
+        "term": "customer service",
+        "score": 0.1156
+      },
+      {
+        "term": "answer",
+        "score": 0.1156
+      },
+      {
+        "term": "service",
+        "score": 0.1156
+      },
+      {
+        "term": "customer",
+        "score": 0.1156
+      },
+      {
+        "term": "update",
+        "score": 0.1092
+      },
+      {
+        "term": "replacement request",
+        "score": 0.1092
+      },
+      {
+        "term": "received clear",
+        "score": 0.1092
+      }
+    ],
+    "durability": [
+      {
+        "term": "feels",
+        "score": 0.1674
+      },
+      {
+        "term": "use",
+        "score": 0.1311
+      },
+      {
+        "term": "stopped",
+        "score": 0.1311
+      },
+      {
+        "term": "normal use",
+        "score": 0.1311
+      },
+      {
+        "term": "normal",
+        "score": 0.1311
+      },
+      {
+        "term": "holding normal",
+        "score": 0.1311
+      },
+      {
+        "term": "stopped holding",
+        "score": 0.1311
+      },
+      {
+        "term": "holding",
+        "score": 0.1311
+      },
+      {
+        "term": "shows",
+        "score": 0.1246
+      },
+      {
+        "term": "enclosure",
+        "score": 0.1246
+      },
+      {
+        "term": "enclosure shows",
+        "score": 0.1246
+      },
+      {
+        "term": "hinge",
+        "score": 0.1246
+      }
+    ],
+    "ease_of_use": [
+      {
+        "term": "settings",
+        "score": 0.1743
+      },
+      {
+        "term": "setup",
+        "score": 0.1206
+      },
+      {
+        "term": "daily",
+        "score": 0.1206
+      },
+      {
+        "term": "controls confusing",
+        "score": 0.1206
+      },
+      {
+        "term": "setup daily",
+        "score": 0.1206
+      },
+      {
+        "term": "controls",
+        "score": 0.1206
+      },
+      {
+        "term": "daily controls",
+        "score": 0.1206
+      },
+      {
+        "term": "confusing",
+        "score": 0.1206
+      },
+      {
+        "term": "basic",
+        "score": 0.1177
+      },
+      {
+        "term": "change",
+        "score": 0.1177
+      },
+      {
+        "term": "change basic",
+        "score": 0.1177
+      },
+      {
+        "term": "search",
+        "score": 0.1177
+      }
+    ],
+    "none": [
+      {
+        "term": "overall experience",
+        "score": 0.0785
+      },
+      {
+        "term": "overall",
+        "score": 0.0785
+      },
+      {
+        "term": "purchase",
+        "score": 0.0785
+      },
+      {
+        "term": "smooth",
+        "score": 0.0785
+      },
+      {
+        "term": "great purchase",
+        "score": 0.0785
+      },
+      {
+        "term": "experience",
+        "score": 0.0785
+      },
+      {
+        "term": "experience smooth",
+        "score": 0.0785
+      },
+      {
+        "term": "great",
+        "score": 0.0785
+      },
+      {
+        "term": "works reliably",
+        "score": 0.0754
+      },
+      {
+        "term": "works",
+        "score": 0.0754
+      },
+      {
+        "term": "reliably",
+        "score": 0.0754
+      },
+      {
+        "term": "straightforward",
+        "score": 0.0582
+      }
+    ],
+    "performance": [
+      {
+        "term": "tasks",
+        "score": 0.1313
+      },
+      {
+        "term": "tasks long",
+        "score": 0.1313
+      },
+      {
+        "term": "long",
+        "score": 0.1313
+      },
+      {
+        "term": "inconsistent",
+        "score": 0.1313
+      },
+      {
+        "term": "performance",
+        "score": 0.1313
+      },
+      {
+        "term": "performance inconsistent",
+        "score": 0.1313
+      },
+      {
+        "term": "inconsistent tasks",
+        "score": 0.1313
+      },
+      {
+        "term": "uneven delay",
+        "score": 0.1313
+      },
+      {
+        "term": "delay frustrating",
+        "score": 0.1313
+      },
+      {
+        "term": "results",
+        "score": 0.1313
+      },
+      {
+        "term": "results uneven",
+        "score": 0.1313
+      },
+      {
+        "term": "frustrating",
+        "score": 0.1313
+      }
+    ]
+  }
+}
